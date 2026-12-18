@@ -334,6 +334,7 @@
 
     .hero-content {
       width: 100%;
+      padding-top: 104px;
       padding-bottom: 11vh;
     }
 
@@ -357,6 +358,34 @@
       letter-spacing: -.014em;
       opacity: .8;
     }
+
+    .research-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px clamp(20px, 3vw, 34px);
+      margin-top: 18px;
+      animation: rise 1s var(--ease) .21s both;
+    }
+
+    .research-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      border-bottom: 1px solid rgba(255, 116, 95, .55);
+      font-size: clamp(15px, 1.2vw, 17px);
+      font-weight: 600;
+      text-decoration: none;
+      transition: border-color .2s ease;
+    }
+
+    .research-links svg {
+      color: var(--coral);
+      transition: transform .2s ease;
+    }
+
+    .research-links a:is(:hover, :focus-visible) { border-color: var(--coral); }
+    .research-links a:is(:hover, :focus-visible) svg { transform: translateX(3px); }
 
     .hero .eyebrow { animation: rise 1s var(--ease) both; }
     .hero h1 { animation: rise 1s var(--ease) .07s both; }
@@ -581,6 +610,10 @@
           <span>Settle <em>never.</em></span>
         </h1>
         <p class="lede">Junilabs is a small research lab for complex systems. Mostly medicine. Occasionally, other terrain.</p>
+        <nav class="research-links" aria-label="Explore our research">
+          <a href="https://www.junilabs.org/als/" aria-label="ALS research — amyotrophic lateral sclerosis">ALS research <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9h14m-6-6 6 6-6 6"/></svg></a>
+          <a href="https://www.junilabs.org/gbm/" aria-label="GBM research — glioblastoma">GBM research <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9h14m-6-6 6 6-6 6"/></svg></a>
+        </nav>
         <div class="meta-row" aria-hidden="true">
           <span>Founded 2026</span><span class="meta-sep"></span>
           <span>Independent</span><span class="meta-sep"></span>
