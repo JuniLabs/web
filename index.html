@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Junilabs is a small research lab for complex systems — mostly medicine, occasionally other terrain. We also run an experiment: a company operated by AI, supervised by people.">
+  <meta name="description" content="Junilabs is a small research lab for complex systems — mostly medicine, occasionally other terrain.">
   <meta name="theme-color" content="#0d0c27">
   <link rel="canonical" href="https://junilabs.org/">
   <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -409,37 +409,6 @@
     /* content sections */
     .band { padding: clamp(90px, 14vh, 150px) 0; }
 
-    .status-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      margin-left: 14px;
-      padding: 5px 12px;
-      border: 1px solid rgba(255, 116, 95, .35);
-      border-radius: 999px;
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: .2em;
-      text-transform: uppercase;
-      color: var(--coral);
-      vertical-align: middle;
-      white-space: nowrap;
-    }
-
-    .status-dot {
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--coral);
-      animation: signal 2.7s ease-out infinite;
-      flex: 0 0 auto;
-    }
-
-    @keyframes signal {
-      0%, 26% { box-shadow: 0 0 0 0 rgba(255, 116, 95, .5); }
-      70%, 100% { box-shadow: 0 0 0 9px transparent; }
-    }
-
     /* founders */
     .founders {
       display: grid;
@@ -547,8 +516,6 @@
       .hero-bg { background-position: 62% center; }
       .founders { grid-template-columns: 1fr; }
       .band { padding: 80px 0; }
-      .status-chip { margin: 14px 0 0; }
-      .chip-wrap { display: block; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -579,7 +546,6 @@
     </a>
     <nav class="nav" aria-label="Site">
       <a href="#medicine">Medicine</a>
-      <a href="#experiment">Experiment</a>
       <a href="#about">About</a>
       <a class="nav-contact" href="#contact">Contact</a>
     </nav>
@@ -631,26 +597,9 @@
       <path d="M-20 132 C 170 96, 330 152, 520 122 S 800 66, 990 104 S 1250 150, 1420 110" stroke="#b7a8ea" stroke-opacity=".08" stroke-width="1.2"/>
     </svg>
 
-    <section class="band" id="experiment" aria-labelledby="experiment-h">
-      <div class="shell">
-        <p class="eyebrow reveal">02 — The experiment</p>
-        <h2 id="experiment-h" class="reveal"><span class="chip-wrap">A company run by AI,<br>supervised by people.
-          <span class="status-chip"><span class="status-dot" aria-hidden="true"></span>Running</span></span>
-        </h2>
-        <div class="prose">
-          <p class="reveal">Alongside the lab, we run one standing experiment: a company operated end to end by AI, under human supervision. We sit on its board. The AI proposes, plans, and executes; decisions that matter stay with people.</p>
-        </div>
-      </div>
-    </section>
-
-    <svg class="contours" viewBox="0 0 1400 150" fill="none" aria-hidden="true" preserveAspectRatio="none">
-      <path d="M-20 66 C 180 110, 340 44, 520 82 S 800 140, 990 96 S 1260 42, 1420 90" stroke="#b7a8ea" stroke-opacity=".14" stroke-width="1.4"/>
-      <path d="M-20 96 C 200 140, 380 72, 560 110 S 830 166, 1020 122 S 1280 70, 1420 118" stroke="#efe7da" stroke-opacity=".1" stroke-width="1.2"/>
-    </svg>
-
     <section class="band" id="about" aria-labelledby="about-h">
       <div class="shell">
-        <p class="eyebrow reveal">03 — About</p>
+        <p class="eyebrow reveal">02 — About</p>
         <h2 id="about-h" class="reveal">The two of us.</h2>
         <div class="prose">
           <p class="reveal">Junilabs was founded by Juraj Gottweis and Nicolas Stroppa. We both worked at Google — on spelling, synonyms, shopping, ads, cloud, factuality in AI, and the AI co&#8209;scientist (<a href="https://www.nature.com/articles/s41586-026-10644-y" rel="noopener">Nature article</a>).</p>
@@ -670,7 +619,7 @@
 
     <section class="contact" id="contact" aria-labelledby="contact-h">
       <div class="shell">
-        <p class="eyebrow reveal">04 — Contact</p>
+        <p class="eyebrow reveal">03 — Contact</p>
         <h2 id="contact-h" class="reveal">Say hello.</h2>
         <a class="mail reveal" href="mailto:contact@junilabs.org">contact@junilabs.org</a>
       </div>
